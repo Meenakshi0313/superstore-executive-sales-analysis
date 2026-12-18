@@ -33,6 +33,16 @@ An interactive two-page **Tableau** dashboard (`1200x900`) built to evaluate rev
 - **Calculated Metrics:** Profit margin ratios, discount tiers, heavy-discount loss tracking, loss-making order share, and shipping turnaround metrics.
 
 ## Repository Structure
-- `tableau/` — Tableau workbook file
-- `images/` — High-resolution dashboard screenshots for documentation
-- `data/` — Cleaned dataset used for the analysis
+
+```text
+├── data/                                        # Source CSV dataset
+│   └── clean_superstore.csv
+├── images                                       
+│   └── 1_Executive_Overview.png
+│   └── 2_Deep-Dive_Analysis.png
+├─  tableau                                     
+│   └── Superstore_Executive_Sales_Analysis (1).twbx
+├── LICENSE                                     
+├── README.md                                       
+
+```
