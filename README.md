@@ -37,12 +37,12 @@ An interactive two-page **Tableau** dashboard (`1200x900`) built to evaluate rev
 ```text
 ├── data/                                        # Source CSV dataset
 │   └── clean_superstore.csv
-├── images                                       
-│   └── 1_Executive_Overview.png
+├── images/                                      # High-resolution dashboard screenshots
+│   ├── 1_Executive_Overview.png
 │   └── 2_Deep-Dive_Analysis.png
-├─  tableau                                     
-│   └── Superstore_Executive_Sales_Analysis.twbx
-├── LICENSE                                     
-├── README.md                                       
+├── tableau/                                     # Packaged Tableau workbook
+│   └── Superstore_Executive_Sales_Analysis (1).twbx
+├── LICENSE                                      # MIT License
+└── README.md                                    # Project documentation and overview                                     
 
 ```
