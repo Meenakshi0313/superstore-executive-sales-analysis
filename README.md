@@ -5,6 +5,7 @@ An interactive two-page **Tableau** dashboard (`1200x900`) built to evaluate rev
 ## Live Dashboard & Previews
 
 [![Tableau Public](https://img.shields.io/badge/Tableau%20Public-View%20Live-E97627?logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/meenakshi.singh1303/viz/Superstore_Executive_Sales_Analysis/ExecutiveOverviewFinancialHealth)
+[![Case Study](https://img.shields.io/badge/Case%20Study-View%20Summary-2C3E50?style=for-the-badge&logo=readme&logoColor=white)](images/case-study-superstore.png)
 
 
 ### Page 1: Executive Overview & Financial Health
