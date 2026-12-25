@@ -1,7 +1,6 @@
 # Superstore Executive Sales & Discount Leakage Analysis
 
 [![Tableau Public](https://img.shields.io/badge/Tableau_Public-Interactive_Dashboard-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/meenakshi.singh1303/viz/Superstore_Executive_Sales_Analysis/ExecutiveOverviewFinancialHealth)
-[![Analytics](https://img.shields.io/badge/Analytics-Profitability_%26_Discounting-2E7D32?style=for-the-badge)]()
 [![Case Study](https://img.shields.io/badge/Case_Study-View_Summary-334155?style=for-the-badge)](images/case-study-superstore.png)
 
 An interactive two-page Tableau dashboard (`1200x900`) built to evaluate revenue growth, regional profitability, and margin erosion caused by discounting across segments, shipping modes, and product sub-categories.
